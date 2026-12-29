@@ -111,12 +111,7 @@ if (tg) {
 
 function openSocial(event, url) {
   event.preventDefault();
-
-  if (tg && tg.openLink) {
-    tg.openLink(url);
-  } else {
-    window.open(url, "_blank");
-  }
+  window.location.href = url;
 }
 </script>
 
