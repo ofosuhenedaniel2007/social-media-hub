@@ -110,9 +110,14 @@ if (tg) {
 }
 
 function openSocial(event, url) {
-  event.preventDefault();
-  window.location.href = url;
-}
+    event.preventDefault();
+
+    if (tg && tg.openLink) {
+        tg.openLink(url);
+    } else {
+        window.open(url, "_blank");
+    }
+  }
 </script>
 
 </body>
